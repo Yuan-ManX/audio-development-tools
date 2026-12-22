@@ -715,6 +715,7 @@ Audio Development Tools (ADT) is a project for advancing sound, speech, and musi
 * [DEX-TTS](https://github.com/winddori2002/DEX-TTS) - Diffusion-based EXpressive Text-to-Speech with Style Modeling on Time Variability.
 * [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) - Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.
 * [tortoise.cpp](https://github.com/balisujohn/tortoise.cpp) - tortoise.cpp: GGML implementation of tortoise-tts.
+* [FireVoice](https://github.com/fabwaseem/firevoice) - FireVoice: desktop app for local text to speech, voice cloning, multi-speaker dialogue, dubbing and transcription.
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
 
